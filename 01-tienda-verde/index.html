@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Productos sencillos para un día a día más reutilizable.">
+  <title>Tienda Verde | Compra con propósito</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="#inicio">hoja<span>+</span></a>
+    <nav aria-label="Navegación principal">
+      <a href="#productos">Productos</a><a href="#nosotros">Nosotros</a>
+    </nav>
+    <button class="cart" type="button" aria-label="Productos en el carrito">Carrito <span id="cart-count">0</span></button>
+  </header>
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-copy">
+        <p class="eyebrow">Pequeños cambios, gran impacto</p>
+        <h1>Elige mejor.<br><em>Vive más simple.</em></h1>
+        <p>Objetos reutilizables para acompañarte todos los días, con menos residuos y más intención.</p>
+        <a class="button button-dark" href="#productos">Explorar productos <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="hero-art" role="img" aria-label="Ilustración de una planta en una maceta"><div class="sun"></div><div class="plant">✳</div><div class="pot"></div><span class="art-note">Hecho para durar</span></div>
+    </section>
+    <section class="products-section" id="productos">
+      <div class="section-heading"><div><p class="eyebrow">Lo que necesitas</p><h2>Favoritos de la tienda</h2></div><p>Diseño funcional para una rutina más consciente.</p></div>
+      <div class="filters" aria-label="Filtrar productos">
+        <button class="filter active" data-category="todos" type="button">Todos</button>
+        <button class="filter" data-category="hogar" type="button">Hogar</button>
+        <button class="filter" data-category="accesorios" type="button">Accesorios</button>
+      </div>
+      <div class="product-grid" id="product-grid" aria-live="polite"></div>
+    </section>
+    <section class="about" id="nosotros"><div class="about-icon">♻</div><div><p class="eyebrow">Nuestra idea</p><h2>Menos desechables.<br>Más buenos hábitos.</h2></div><p>Empezar no tiene que ser complicado. Encuentra productos útiles, duraderos y fáciles de incorporar a tu día.</p></section>
+  </main>
+  <footer class="site-footer"><a class="logo" href="#inicio">hoja<span>+</span></a><p>Compra con propósito · 2026</p><a href="#inicio">Volver arriba ↑</a></footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

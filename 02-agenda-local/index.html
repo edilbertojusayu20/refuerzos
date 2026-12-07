@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Encuentra planes culturales, talleres y encuentros en tu ciudad.">
+  <title>Agenda Local | Planes que conectan</title><link rel="stylesheet" href="styles.css"><script src="script.js" defer></script>
+</head>
+<body>
+  <header class="header"><a class="brand" href="#inicio"><span>●</span> agenda local</a><nav aria-label="Navegación principal"><a href="#eventos">Eventos</a><a href="#comunidad">Comunidad</a></nav><a class="header-link" href="#suscripcion">Recibe novedades <span>↗</span></a></header>
+  <main>
+    <section class="hero" id="inicio"><div class="hero-content"><p class="eyebrow">Tu ciudad está pasando</p><h1>Hay un plan<br>para <em>cada día.</em></h1><p>Conoce talleres, música y encuentros cerca de ti. Sal, aprende y conecta con tu comunidad.</p><a class="button" href="#eventos">Ver próximos eventos <span>↓</span></a></div><div class="hero-visual"><div class="hero-label">CULTURA<br>EN COMUNIDAD</div><div class="circle circle-one"></div><div class="circle circle-two"></div><div class="hero-emoji">🎨</div><span class="star">✳</span></div></section>
+    <section class="events" id="eventos"><div class="section-top"><div><p class="eyebrow">Guarda la fecha</p><h2>Próximos eventos</h2></div><p>Encuentros sencillos para descubrir algo nuevo.</p></div><div class="event-filters" role="group" aria-label="Filtrar por tipo de evento"><button class="active" data-type="todos" type="button">Todos</button><button data-type="taller" type="button">Talleres</button><button data-type="musica" type="button">Música</button><button data-type="comunidad" type="button">Comunidad</button></div><div id="event-list" class="event-grid" aria-live="polite"></div></section>
+    <section class="community" id="comunidad"><div class="community-mark">◎</div><div><p class="eyebrow">Hecho entre todos</p><h2>Las mejores historias<br>empiezan en tu barrio.</h2></div><p>Apoyamos a organizadores locales y espacios independientes. ¿Tienes un plan para compartir? Invita a más personas a participar.</p></section>
+    <section class="subscribe" id="suscripcion"><div><p class="eyebrow">Un correo cada semana</p><h2>Planes frescos<br>en tu bandeja.</h2></div><form id="subscribe-form"><label for="email">Tu correo electrónico</label><div class="form-row"><input id="email" name="email" type="email" placeholder="nombre@correo.com" required><button type="submit">Suscribirme <span>→</span></button></div><p id="form-message" class="form-message" role="status" aria-live="polite">Sin spam, solo buenos planes.</p></form></section>
+  </main><footer class="footer"><a class="brand" href="#inicio"><span>●</span> agenda local</a><p>Planes para encontrarnos · 2026</p><a href="#inicio">Volver arriba ↑</a></footer>
+</body></html>
